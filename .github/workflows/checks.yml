@@ -174,7 +174,7 @@ jobs:
   copyright:
     permissions:
       contents: read
-    uses: opentofu/scripts/.github/workflows/copyright.yml@main
+    uses: opentofu/scripts/.github/workflows/copyright.yml@7ea5479f60af83dac1fe2ca001128a65700d59e3 # main
     with:
       ignore-patterns: "*/.git* */vendor/* */node_modules/* */.workdir* */website/* */tfplugin*.proto"
 
